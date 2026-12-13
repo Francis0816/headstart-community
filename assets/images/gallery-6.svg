@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<rect width="800" height="600" fill="#F6D9B8"/>
+<g fill="#E07A5F" opacity=".35"><circle cx="160.0" cy="150.0" r="96.0"/><circle cx="656.0" cy="468.0" r="144.0"/><rect x="463.99999999999994" y="60.0" width="160.0" height="160.0" rx="28"/></g>
+<text x="50%" y="50%" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" fill="#3a2e2a">Gallery photo 6</text>
+<text x="50%" y="350.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#3a2e2a" opacity=".7">Replace with a real photo</text>
+</svg>

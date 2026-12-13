@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" width="1200" height="1000">
+<rect width="1200" height="1000" fill="#F6D9B8"/>
+<g fill="#E07A5F" opacity=".35"><circle cx="240.0" cy="250.0" r="144.0"/><circle cx="983.9999999999999" cy="780.0" r="216.0"/><rect x="696.0" y="100.0" width="240.0" height="240.0" rx="28"/></g>
+<text x="50%" y="50%" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" fill="#3a2e2a">Hero photo placeholder</text>
+<text x="50%" y="575.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#3a2e2a" opacity=".7">Replace with a real photo</text>
+</svg>
